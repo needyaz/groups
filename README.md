@@ -1,7 +1,5 @@
 # groups
 
-[![CI](https://github.com/needyaz/groups/actions/workflows/ci.yml/badge.svg)](https://github.com/needyaz/groups/actions/workflows/ci.yml)
-
 End-to-end-encrypted group membership: models, key rotation, per-member
 encrypted manifests, and a signed ownership charter. This package is the
 group-membership logic that shipped in a production app, extracted in
